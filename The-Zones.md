@@ -9,7 +9,9 @@ You begin in Part 1 where you go through these zones:
 8. Scrap Brain Zone
 9. Sky Base Zone (from Sonic 1 SMS/GG)
 10. Final Zone
+
 Once you beat Final Zone you will get a cutscene, followed by another which takes you into Part 2 where you go through these zones:
+
 1. Emerald Hill Zone
 2. Chemical Plant Zone
 3. Aquatic Ruin Zone
