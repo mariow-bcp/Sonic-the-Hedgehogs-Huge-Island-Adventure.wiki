@@ -26,4 +26,5 @@ Once you beat Final Zone you will get a cutscene, followed by another which take
 12. Sky Chase Zone
 13. Wing Fortress Zone
 14. Death Egg Zone
+
 In Part 1 with 50 rings you can jump into a giant ring where you can go into the Sonic 1 special stages. In Part 2 you can jump at the checkpoint with 50 rings to go into a variation of the Sonic 2 special stages where you can get a 1UP instead of a chaos emerald.
