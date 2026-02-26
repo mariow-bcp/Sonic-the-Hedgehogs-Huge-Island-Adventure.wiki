@@ -1,4 +1,4 @@
-Here are the Stars of the Show! Please do note that the artwork are from the NTSC-J Sonic games.
+Here are the Stars of the Show!
 
 * Sonic the Hedgehog: The Main Hero of the show. Can Drop Dash and Super Peel-Out.
 * Miles Tails Prower: Sonic's flying friend. Can fly and swim.
