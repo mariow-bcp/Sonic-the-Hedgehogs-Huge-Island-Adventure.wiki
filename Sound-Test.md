@@ -5,6 +5,6 @@ There are also cheats too that you can activate using this. They are:
 * Debug/Edit Mode
 * Play as Ashura
 * Play as redhotsonic
-* Access Aqua Lake
+* Access Aqua Lake from Sonic 2 Master System/Game Gear
 * Access Green Hills from Sonic 2 Master System/Game Gear
 * Fully Complete save file #1 (Unlocks Alex Kidd and Opa-Opa and the ending music as the title screen music)
